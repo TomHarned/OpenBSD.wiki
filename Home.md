@@ -21,7 +21,7 @@
 ## Bash/Bashrc
 - get settings from your current bashrc or look something up -- need good fonts
 
-## Try fish for your shell?
+## use ksh (the default)
 
 ## Programs
 ### Firefox - be sure to harden it using guide on privacy tools i/o
