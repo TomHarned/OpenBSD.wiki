@@ -7,6 +7,11 @@
 
 ## Setup Wifi
 
+## Setup Doas
+
+## Setup Firefox -- Harden it
+
+
 ## Install a Desktop
 
 ## Vim/vimrc
