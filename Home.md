@@ -1,5 +1,5 @@
 # Installation
-
+[This](https://www.gabsoftware.com/tutorials/tutorial-how-to-install-openbsd-6-1-step-by-step/) is the best guide I've found so far. Supplement it with Absolute OpenBSD.
 ## VM (Using Virtual Box)
 * Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
 
