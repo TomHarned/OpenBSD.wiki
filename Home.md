@@ -3,6 +3,7 @@
 ## VM (Using Virtual Box)
 * Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
 * [Guide](https://www.romanzolotarev.com/virtualbox/openbsd.html) specifically for a virtualbox install
+* [Guide for bare metal install with disk encryption](https://www.romanzolotarev.com/openbsd/install.html)
 ## Disk Encryption
 
 ## Setup Wifi
