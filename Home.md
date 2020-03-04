@@ -2,7 +2,7 @@
 [This](https://www.openbsdhandbook.com/) is the best guide I've found so far. Supplement it with Absolute OpenBSD.
 ## VM (Using Virtual Box)
 * Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
-
+* [Guide](https://www.romanzolotarev.com/virtualbox/openbsd.html) specifically for a virtualbox install
 ## Disk Encryption
 
 ## Setup Wifi
