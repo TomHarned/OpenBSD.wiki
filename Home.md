@@ -10,6 +10,8 @@
 ## Install a Desktop
 
 ## Vim/vimrc
+- YouCompleteMe
+- Pathogen or Vundle package manager
 
 ## Bash/Bashrc
 - get settings from your current bashrc or look something up -- need good fonts
