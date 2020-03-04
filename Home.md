@@ -5,7 +5,7 @@
 * [Guide for bare metal install with disk encryption](https://www.romanzolotarev.com/openbsd/install.html) - use this only for encryption piece. Use the guide below for everything else.
 * [This](https://www.openbsdhandbook.com/) is another good guide I've found. Supplement it with Absolute OpenBSD.
 ## Disk Encryption
-* Read [this good guide](https://www.tumfatig.net/20190311/openbsd-laptop-with-full-disk-encryption/) then read the openBSD disk encrption documentation -- try it on a vulture instance. 
+* Read [this good guide](https://www.tumfatig.net/20190311/openbsd-laptop-with-full-disk-encryption/) then read the openBSD disk encrption documentation -- try it on a vulture instance.- Better Yet, try OpenBSD amsterdam 
 * Google MBR vs. GPT/UEFI (something to do with the BIOS)
 ## Setup Wifi
 
