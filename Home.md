@@ -18,10 +18,21 @@
 
 
 ## Programs
+### Firefox - be sure to harden it using guide on privacy tools i/o
 
+### Keepassxc
+
+### Okular
 ### norvpn (either openvpn or wireguard)
 
 ### NextCloud
 use [this guide](https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html)
+
+### IRC
+- Try xchat (Gui) or epic (CLI)
+
+### Crypto stuff
+
+
 
 
