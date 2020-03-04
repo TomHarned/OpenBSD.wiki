@@ -1,4 +1,25 @@
 # Installation
 
 ## VM (Using Virtual Box)
-* Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/)
+* Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
+
+## Disk Encryption
+
+## Setup Wifi
+
+## Install a Desktop
+
+## Vim/vimrc
+
+## Bash/Bashrc
+- get settings from your current bashrc or look something up -- need good fonts
+
+
+## Programs
+
+### norvpn (either openvpn or wireguard)
+
+### NextCloud
+use [this guide](https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html)
+
+
