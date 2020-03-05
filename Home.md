@@ -13,11 +13,15 @@ Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#net
 ## Setup Doas
 [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#initial-configuration](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#initial-configuration)
 
+## Set up X11 and a Window Manager
+https://www.c0ffee.net/blog/openbsd-on-a-laptop
 
+ratpoison via pkg_add
+i3 pkg_add?
 ## Setup Firefox -- Harden it
 
 
-## Install a Desktop
+
 
 ## Vim/vimrc
 - YouCompleteMe
