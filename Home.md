@@ -7,6 +7,9 @@
 ## Disk Encryption
 * Read [this good guide](https://www.tumfatig.net/20190311/openbsd-laptop-with-full-disk-encryption/) then read the openBSD disk encrption documentation -- try it on a vulture instance.- Better Yet, try OpenBSD amsterdam 
 * Google MBR vs. GPT/UEFI (something to do with the BIOS)
+## Install
+Use the defaults, except be sure to set start X window with xendom to YES
+
 ## Setup Wifi
 Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking)
   
