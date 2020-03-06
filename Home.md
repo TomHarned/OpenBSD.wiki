@@ -20,6 +20,17 @@ Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#net
 replace what's in etc/installurl with:
 https://cdn.openbsd.org/pub/OpenBSD
 
+## Window Managers
+pkg_add i3
+pkg_add ratpoison
+
+Make sure xenodm is enabled
+
+#### To Switch Window managers
+* create a file called .xsession in home dir
+* add exec /usr/local/bin/NEW_WINDOW_MANAGER as the last line in xsession
+* any other sh commands should come before it and end with "&" so they run in the background
+
 ## Setup Firefox -- Harden it
 doas pkg_add firefox
 
