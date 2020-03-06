@@ -13,6 +13,10 @@ Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#net
 ## Setup Doas
 [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#initial-configuration](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#initial-configuration)
 
+## Fix url to install packages
+replace what's in etc/installurl with:
+https://cdn.openbsd.org/pub/OpenBSD
+
 ## Setup Firefox -- Harden it
 doas pkg_add firefox
 
