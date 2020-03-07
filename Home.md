@@ -3,7 +3,7 @@
 * For a VM Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
 * For a bare metal install download the .fs file
   - create a bootable usb
-  - run df -h to get the device name (in this case it's sda1)
+  - run sudo fdisk -l to get the device name (in this case it's sda1)
   - reformat drive
     - if you're on ubuntu you can do this with the disk utility
   - make a bootable: sudo dd if=install66.fs of=/dev/sda1 bs=1Msudo dd if=install66.fs of=/dev/sda1 bs=1M
