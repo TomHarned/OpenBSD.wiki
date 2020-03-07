@@ -20,6 +20,8 @@ Use the defaults, except be sure to set start X window with xendom to YES
 
 ## Setup Wifi
 Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking)
+
+* Make sure your channel is set to "auto" in your router
   
 ## Setup Doas
 [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#initial-configuration](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#initial-configuration)
