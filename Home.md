@@ -3,6 +3,9 @@
 * For a VM Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
 * For a bare metal install download the .fs file
   - create a bootable usb
+  - run df -h to get the device name (in this case it's sda1)
+  - reformat drive
+  - make a bootable: sudo dd if=install66.fs of=/dev/sda1 bs=1M
 * [Guide](https://www.romanzolotarev.com/virtualbox/openbsd.html) specifically for a virtualbox install
 * [Guide for bare metal install with disk encryption](https://www.romanzolotarev.com/openbsd/install.html) - use this only for encryption piece. Use the guide below for everything else.
 * [This](https://www.openbsdhandbook.com/) is another good guide I've found. Supplement it with Absolute OpenBSD.
