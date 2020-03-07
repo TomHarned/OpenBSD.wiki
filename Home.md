@@ -76,6 +76,7 @@ i3 pkg_add?
 ### Firefox - be sure to harden it using guide on privacy tools i/o
 
 ### Keepassxc
+pkg_add keepassxc
 
 ### Okular
 ### norvpn (either openvpn or wireguard)
@@ -87,6 +88,9 @@ use [this guide](https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html)
 - Try xchat (Gui) or epic (CLI)
 
 ### Crypto stuff
+
+# Good general pages
+https://www.romanzolotarev.com/openbsd/
 
 
 
