@@ -43,6 +43,14 @@ Make sure xenodm is enabled
 doas pkg_add firefox
 
 This will allow you to use online guides
+## Next Cloud
+https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html
+
+## Nordvpn / Wireguard / OpenVPN
+https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html
+## Signal
+https://h3artbl33d.nl/communication/2019/05/20/signal-openbsd/
+
 
 ## 
 ## Create Initial Settings and Set up X11 and a Window Manager
