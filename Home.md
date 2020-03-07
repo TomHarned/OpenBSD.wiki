@@ -5,6 +5,8 @@
   - create a bootable usb
   - run df -h to get the device name (in this case it's sda1)
   - reformat drive
+    - sudo umount /dev/sda1
+    - sudo mkfs.vfat /dev/sda1
   - make a bootable: sudo dd if=install66.fs of=/dev/sda1 bs=1M
 * [Guide](https://www.romanzolotarev.com/virtualbox/openbsd.html) specifically for a virtualbox install
 * [Guide for bare metal install with disk encryption](https://www.romanzolotarev.com/openbsd/install.html) - use this only for encryption piece. Use the guide below for everything else.
