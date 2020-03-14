@@ -43,7 +43,11 @@ Make sure xenodm is enabled
 
 ## Setup Firefox -- Harden it
 doas pkg_add firefox
-
+### Setup your python environment
+doas pkg_add python
+  
+**Download the rest of your packages from here**
+http://ports.su/lang/python
 This will allow you to use online guides
 ## Next Cloud
 https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html
