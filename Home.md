@@ -41,6 +41,9 @@ Make sure xenodm is enabled
 * add exec /usr/local/bin/NEW_WINDOW_MANAGER as the last line in xsession
 * any other sh commands should come before it and end with "&" so they run in the background
 
+### Make your Desktop Env nicer
+https://edakawa.org/guide-customize-x-openbsd.html
+
 ## Setup Firefox -- Harden it
 doas pkg_add firefox
 ### Setup your python environment
