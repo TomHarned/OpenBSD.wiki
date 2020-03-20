@@ -44,6 +44,14 @@ Make sure xenodm is enabled
 ### Make your Desktop Env nicer
 https://edakawa.org/guide-customize-x-openbsd.html
 
+### Make nice terminal fonts
+xterm*faceName: Monospace
+xterm*faceSize: 14
+
+Then run the following:
+
+xrdb -merge ~/.Xresources
+
 ## Setup Firefox -- Harden it
 doas pkg_add firefox
 ### Setup your python environment
