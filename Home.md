@@ -48,6 +48,12 @@ https://edakawa.org/guide-customize-x-openbsd.html
 xterm*faceName: Monospace
 xterm*faceSize: 14
 
+### Change fish shell prompt
+in .config/fish/functions/fish_prompt.fish
+`function fish_prompt
+    echo (basename $PWD)"$ "
+end`
+
 Then run the following:
 
 xrdb -merge ~/.Xresources
