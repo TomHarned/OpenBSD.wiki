@@ -62,6 +62,10 @@ xrdb -merge ~/.Xresources
 doas pkg_add firefox
 ### Setup your python environment
 doas pkg_add python
+
+### Setup up bash
+- see file
+use this site to get good colors on ls command https://openbsd-systems.blogspot.com/2005/04/how-to-get-colors-in-openbsd-terminals.html
   
 **Download the rest of your packages from here**
 http://ports.su/lang/python
