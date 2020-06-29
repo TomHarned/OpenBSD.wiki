@@ -93,6 +93,9 @@ i3 pkg_add?
 ## Vim/vimrc
 - YouCompleteMe
 - Pathogen or Vundle package manager
+- Map Caps Lock to Escape
+  - In .xsession file, put the following:
+  - xmodmap -e "clear lock" -e "keycode 66 = Escape" -e "keycode 9 = Caps_Lock"
 
 ## Bash/Bashrc
 - get settings from your current bashrc or look something up -- need good fonts
