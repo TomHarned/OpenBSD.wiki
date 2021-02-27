@@ -35,8 +35,8 @@ replace what's in etc/installurl with:
 https://cdn.openbsd.org/pub/OpenBSD
 
 ## Window Managers
-pkg_add i3
-pkg_add ratpoison
+### Set up suckless dwn and other tools
+[use this link](https://paedubucher.ch/articles/2020-09-05-openbsd-on-the-desktop-part-i.html)
 
 Make sure xenodm is enabled
 
