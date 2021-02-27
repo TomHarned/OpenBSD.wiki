@@ -36,8 +36,8 @@ https://cdn.openbsd.org/pub/OpenBSD
 
 ## Window Managers
 ### Set up suckless dwn and other tools
-[use this link](https://paedubucher.ch/articles/2020-09-05-openbsd-on-the-desktop-part-i.html)
-
+- [use this link](https://paedubucher.ch/articles/2020-09-05-openbsd-on-the-desktop-part-i.html)
+- You can also get a lot of suckless programs via [OpenBSD packages](https://openports.se/)
 Make sure xenodm is enabled
 
 #### To Switch Window managers
@@ -79,6 +79,7 @@ https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html
 
 ## Nordvpn / Wireguard / OpenVPN
 https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html
+
 ## Signal
 https://h3artbl33d.nl/communication/2019/05/20/signal-openbsd/
 
@@ -87,17 +88,11 @@ https://h3artbl33d.nl/communication/2019/05/20/signal-openbsd/
 ## Create Initial Settings and Set up X11 and a Window Manager
 https://www.c0ffee.net/blog/openbsd-on-a-laptop
 
-ratpoison via pkg_add
-i3 pkg_add?
-
-
-
-
-
-## Vim/vimrc
+## Vim/vimrc (needs update for neovim)
 - YouCompleteMe
 - Pathogen or Vundle package manager
-- Map Caps Lock to Escape
+
+## Map Caps Lock to Escape
   - In .xsession file, put the following:
   - xmodmap -e "clear lock" -e "keycode 66 = Escape" -e "keycode 9 = Caps_Lock"
 
@@ -120,6 +115,7 @@ use [this guide](https://adrianobarbosa.xyz/blog/compile-nextcloud-client.html)
 
 ### IRC
 - Try xchat (Gui) or epic (CLI)
+- Try suckless simple IRC
 
 ### Crypto stuff
 
