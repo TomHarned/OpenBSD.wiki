@@ -20,7 +20,11 @@ Use the defaults, except be sure to set start X window with xendom to YES
 
 ## Setup Wifi
 Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking)
-* Set it to 
+* Set up `/etc/hostname.iwn0` file (assuming iwn0 is your wifi device) - be sure to quote both the network name and password
+```
+nwid "YourWifiNetwork" wpakey "yourpassword"
+dhcp
+```
 * Make sure your channel is set to "auto" in your router
   
 ## Setup Doas
