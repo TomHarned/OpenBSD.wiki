@@ -1,7 +1,7 @@
 # Installation
 
 * For a VM Download the ISO file from the latest version [here](https://cdn.openbsd.org/pub/OpenBSD/6.6/amd64/) - choose the install.iso file.
-* For a bare metal install download the .fs file
+* For a bare metal install download the `installXX.img` file from the the [OpenBSD Website](https://www.openbsd.org/faq/faq4.html#Download)
   - create a bootable usb
   - run sudo fdisk -l to get the device name (in this case it's sda1)
   - reformat drive
