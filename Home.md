@@ -38,6 +38,7 @@ https://cdn.openbsd.org/pub/OpenBSD
 ## Window Managers
 ### Set up suckless dwn and other tools
 - [use this link](https://paedubucher.ch/articles/2020-09-05-openbsd-on-the-desktop-part-i.html)
+- for st term, use [this fork](https://github.com/khuedoan/st)
 - You can also get a lot of suckless programs via [OpenBSD packages](https://openports.se/)
 Make sure xenodm is enabled
 
