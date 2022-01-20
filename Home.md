@@ -22,9 +22,24 @@ Use the defaults, except be sure to set start X window with xendom to YES
 ## Setup Wifi
 Use the instructions here: [https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking](https://www.c0ffee.net/blog/openbsd-on-a-laptop/#networking)
 * Set up `/etc/hostname.iwn0` file (assuming iwn0 is your wifi device) - be sure to quote both the network name and password
+Assuming your wireless card is iwn0, create /etc/hostname.iwn0 with the following:
 ```
-nwid "YourWifiNetwork" wpakey "yourpassword"
+/etc/hostname.iwn0
+join "YOUR_SSID" wpakey "YOUR_PASSPHRASE"
+# you can specify other networks here too, in order of priority:
+# join "WORK_SSID" wpakey "WORK_PASSPHRASE"
+# join "OPEN_COFFEE_SHOP"
 dhcp
+inet6 autoconf
+up powersave
+```
+
+To test your changes, undo the manual configuration we performed and run the netstart script:
+```
+ifconfig em0 down
+ifconfig iwn0 down
+pkill dhclient
+sh /etc/netstart
 ```
 * Make sure your channel is set to "auto" in your router
   
